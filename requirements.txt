@@ -1,0 +1,7 @@
+otter-grader
+pandas
+numpy
+scipy
+matplotlib
+openpyxl
+jupyter
